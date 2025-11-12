@@ -1,0 +1,113 @@
+﻿###############################################################################
+# Visual Studio / .NET (works great for .NET 9 solutions in VS 2022)
+###############################################################################
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Bb]ld/
+[Oo]ut/
+x86/
+x64/
+ARM/
+ARM64/
+
+# Visual Studio workspace
+.vs/
+*.suo
+*.user
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+# Debug/release (legacy patterns)
+[Dd]ebug*/
+[Rr]elease*/
+[Rr]eleases/
+
+# Test results and coverage
+[Tt]est[Rr]esult*/
+[Tt]est[Rr]esults*/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+*.opencover.xml
+*coverage*.xml
+*.lcov
+
+# NuGet
+packages/*
+!packages/build/
+!packages/repositories.config
+*.nupkg
+*.snupkg
+# NuGet v3 cache (keep global cache outside repo; this is for repo-local caches only)
+.nuget/NuGet.exe
+
+# Entity Framework / SQL local DBs (do not ignore Migrations/)
+*.mdf
+*.ldf
+
+# Tooling, analyzers, reports
+.sonarqube/
+.scannerwork/
+StyleCop.Cache
+
+# JetBrains Rider / ReSharper
+.idea/
+*.sln.iml
+_ReSharper*/
+*.ReSharper
+*.DotSettings.user
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+*.ncrunchsolution*
+*.ncrunchproject*
+
+# VS Code (keep common shared JSONs)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ASP.NET / Azure Functions (local secrets)
+local.settings.json
+
+# Node / SPA subprojects (if present)
+node_modules/
+bower_components/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
+*.swo
+
+# OS junk
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Linux
+*~
+.directory
+
+# Archives (often generated artifacts)
+*.zip
+*.7z
+*.tar
+*.tar.gz
